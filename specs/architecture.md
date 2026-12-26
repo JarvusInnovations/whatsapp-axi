@@ -93,7 +93,8 @@ a guarantee.
 - The source in this repository is MIT.
 - A compiled daemon contains a GPL-3.0 library (through whatsmeow), so **daemon binaries are
   distributed under GPL-3.0 terms**, with a notices file and a pointer to the exact source. The
-  CLI is a separate program and stays MIT. See [distribution.md](distribution.md).
+  CLI is a separate program and stays MIT. See [distribution.md](distribution.md). Why:
+  [0001](decisions/0001-daemon-binaries-gpl-source-mit.md).
 
 ## Spec map
 
