@@ -11,7 +11,8 @@ what is kept, and nothing that is not kept is ever written or shown.**
 | `whatsapp-axid` (the daemon) | Go, on [whatsmeow](https://github.com/tulir/whatsmeow) | Holds one account's linked-device session, talks to WhatsApp, applies the account's scope, owns every file |
 | `whatsapp-axi` (the CLI) | TypeScript, on axi-sdk-js | What agents and people run. Talks only to a local daemon. Prints TOON |
 
-- The CLI never talks to WhatsApp and never opens the daemon's files.
+- The CLI never talks to WhatsApp and never opens the daemon's files. With the daemon down it
+  fails with the start command. Why: [0004](decisions/0004-cli-fails-when-the-daemon-is-down.md).
 - The daemon binary is the **only writer** of an account's files. The CLI changes settings by
   asking the running daemon, and creates an account by running a one-shot subcommand of the daemon
   binary (see [daemon.md](daemon.md)).
