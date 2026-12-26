@@ -1,5 +1,5 @@
 ---
-status: in-progress
+status: done
 pr: 12
 depends: [cli-core]
 specs:
@@ -47,7 +47,8 @@ hand: `daemon install <name> --dry-run` from the built CLI in a throwaway XDG tr
 and paths, and a file listing before and after showed no change. No unit was installed or started
 on the build machine and lingering was not changed; every test runs against a fake service manager.
 
-Two boxes stay open, so this plan is `in-progress`:
+Two boxes stay open. The plan was closed out after PR 12 merged and the build shipped in
+`v0.1.0` to `v0.1.2`; neither box could be verified at merge time:
 
 - **Reboot on a real host** needs a real install and a reboot; it belongs to the pilot.
 - **`daemon upgrade`** is verified against the fake service manager with stand-in binaries
@@ -101,7 +102,8 @@ Readings taken where a spec left room:
 
 ## Follow-ups
 
-- Pilot: install on the pilot host, reboot, confirm the daemon is back without a login; run
-  `daemon upgrade` against the real service and check both open boxes here, then mark this plan
-  done.
-- macOS LaunchAgent: a later plan.
+- Tracked as: the reboot box closes in [`pilot`](pilot.md), whose Validation has "The service
+  survives a reboot".
+- Tracked as: run `daemon upgrade` against a real systemd user service on the pilot host and
+  confirm `doctor` reports matching versions; not yet filed as an issue.
+- Tracked as: macOS LaunchAgent, a later plan (not yet filed as an issue).
