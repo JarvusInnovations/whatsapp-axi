@@ -27,7 +27,8 @@ a working CLI and daemon on a supported platform, with no Go toolchain.
   target OS and architecture.
 - The SQLite driver is a pure-Go one. The connection string turns on foreign keys, WAL and a busy
   timeout; the exact string is fixed in code in one place and covered by a test that opens and
-  migrates both databases. Why: [0002](decisions/0002-pure-go-sqlite-driver.md).
+  migrates both databases. Not a CGO driver such as `mattn/go-sqlite3`, because CGO needs a C
+  toolchain per target where a pure-Go driver cross-compiles every platform from one host.
 - The daemon version and the library version are stamped in at build time and reported by
   `whatsapp-axid version` and by `status`.
 - Builds are reproducible from the tagged source and the committed module checksums.
