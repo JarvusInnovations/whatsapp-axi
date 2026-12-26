@@ -57,7 +57,7 @@ Every directory above is 0700.
   (see [events.md](events.md)).
 - Both databases are SQLite, opened with a pure-Go driver (no CGO), with foreign keys on, WAL
   journaling and a busy timeout. Foreign keys are required: the library refuses to set up its
-  tables without them.
+  tables without them. Why pure Go: [0002](decisions/0002-pure-go-sqlite-driver.md).
 
 ## What is kept
 
