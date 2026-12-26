@@ -97,7 +97,8 @@ delete `store.db`.
 ## Receipts and typing
 
 What other people see on their phones should match what the account's user has actually done. A
-person, or a bot, has not read a message just because a daemon stored it.
+person, or a bot, has not read a message just because a daemon stored it. Why on-read is the
+default: [0006](decisions/0006-read-receipts-on-read.md).
 
 | Signal | Sent when |
 | --- | --- |
