@@ -36,8 +36,7 @@ a working CLI and daemon on a supported platform, with no Go toolchain.
 
 - **Source.** Everything in this repository is MIT.
 - **Daemon binaries.** A compiled daemon includes a GPL-3.0 library, so each binary is distributed
-  under GPL-3.0. Why: [0001](decisions/0001-daemon-binaries-gpl-source-mit.md). Every platform
-  package contains:
+  under GPL-3.0. Every platform package contains:
   - the GPL-3.0 licence text
   - a `NOTICES` file listing every compiled-in dependency with its version and licence
   - a statement of where the complete corresponding source is: this repository at the release tag,
