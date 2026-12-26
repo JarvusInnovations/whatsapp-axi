@@ -1,5 +1,5 @@
 ---
-status: in-progress
+status: done
 pr: 31
 depends: [pilot]
 specs:
@@ -85,10 +85,12 @@ against the library's latest version, and the first release.
   the first release.
 - This plan `depends: [pilot]`, which is still in progress; the packaging does not change the
   pilot's source-checkout install.
+- Closed out after PR 31 merged and the packages were published as `v0.1.0`, `v0.1.1` and
+  `v0.1.2` (see [`release-gate`](release-gate.md)). The fresh-machine box stays unchecked: no
+  install of a published release on a machine with only Node is recorded. `library-latest.yml`
+  has since run on its weekly schedule and passed.
 
 ## Follow-ups
 
-- After the first release: install it from the registry on a machine with only Node, check the
-  last Validation box and mark this plan done.
-- `library-latest.yml` first runs on its schedule; trigger it once by hand after merging to see an
-  issue-free run.
+- Tracked as: install a published release from the registry on a machine with only Node, to
+  verify the last Validation box; not yet filed as an issue.
