@@ -44,8 +44,7 @@ HTTP/1.1 over the socket, with JSON bodies.
 - One request per connection is enough; the daemon also accepts keep-alive.
 
 This was chosen because both sides have it built in, a streaming response is natural, and a person
-can debug it with `curl --unix-socket`. The options weighed:
-[0003](decisions/0003-http-over-unix-socket.md).
+can debug it with `curl --unix-socket`.
 
 ## Version check
 
