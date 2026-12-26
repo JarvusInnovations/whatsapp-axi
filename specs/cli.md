@@ -151,6 +151,8 @@ Every list states its size against the whole: `count: N of M`, and when N is les
 
 `DAEMON_NOT_RUNNING` suggests `daemon start <name>` only for an account installed as a service;
 for one that is not, it suggests `daemon install <name>` or `daemon run`, as the home view does.
+Not socket activation or starting a daemon on demand, because the WhatsApp connection must stay
+up to receive messages, so the daemon has to run all the time anyway.
 
 | Command | Does |
 | --- | --- |

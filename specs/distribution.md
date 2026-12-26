@@ -12,7 +12,9 @@ a working CLI and daemon on a supported platform, with no Go toolchain.
 
 - The main package lists the platform packages as **optional dependencies**, each restricted by
   `os` and `cpu`, so a package manager installs only the one that fits. Nothing runs at install
-  time: there is no post-install script and no download.
+  time: there is no post-install script and no download. Not a post-install download of the
+  binary, because it fails under `--ignore-scripts` and package managers that block install
+  scripts.
 - All packages of a release share one version number.
 - The CLI finds the daemon binary in this order: the `WHATSAPP_AXI_DAEMON` environment variable; a
   binary built in a source checkout next to the CLI; the installed platform package. If none is
@@ -26,7 +28,8 @@ a working CLI and daemon on a supported platform, with no Go toolchain.
   target OS and architecture.
 - The SQLite driver is a pure-Go one. The connection string turns on foreign keys, WAL and a busy
   timeout; the exact string is fixed in code in one place and covered by a test that opens and
-  migrates both databases.
+  migrates both databases. Not a CGO driver such as `mattn/go-sqlite3`, because CGO needs a C
+  toolchain per target where a pure-Go driver cross-compiles every platform from one host.
 - The daemon version and the library version are stamped in at build time and reported by
   `whatsapp-axid version` and by `status`.
 - Builds are reproducible from the tagged source and the committed module checksums.
