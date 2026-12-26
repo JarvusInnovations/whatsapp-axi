@@ -1,11 +1,18 @@
 {
-  "version": 2,
   "skills": {
     "jarvus-axi": {
-      "source": "JarvusInnovations/agent-skills",
-      "sourceType": "github",
+      "computedHash": "129c85079e810aae5b48db5da3fe6534f9d4570ef0ebe0dba3b870ae915d769c",
       "skillPath": "skills/jarvus-axi/SKILL.md",
-      "computedHash": "129c85079e810aae5b48db5da3fe6534f9d4570ef0ebe0dba3b870ae915d769c"
+      "source": "JarvusInnovations/agent-skills",
+      "sourceType": "github"
+    },
+    "specops": {
+      "commit": "c77206918b13b949b2536095c47d5621a5e33ffd",
+      "computedHash": "766ea763221e2b8e6fdf4cb411da3cbc28ce2e927e31dc8ce471062a9c03e55f",
+      "skillPath": "skills/specops/SKILL.md",
+      "source": "JarvusInnovations/specops",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
