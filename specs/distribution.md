@@ -12,7 +12,8 @@ a working CLI and daemon on a supported platform, with no Go toolchain.
 
 - The main package lists the platform packages as **optional dependencies**, each restricted by
   `os` and `cpu`, so a package manager installs only the one that fits. Nothing runs at install
-  time: there is no post-install script and no download.
+  time: there is no post-install script and no download. Why:
+  [0005](decisions/0005-platform-packages-as-optional-dependencies.md).
 - All packages of a release share one version number.
 - The CLI finds the daemon binary in this order: the `WHATSAPP_AXI_DAEMON` environment variable; a
   binary built in a source checkout next to the CLI; the installed platform package. If none is
